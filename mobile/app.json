@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Solo Leveling",
+    "slug": "solo-leveling",
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait"
+  }
+}
